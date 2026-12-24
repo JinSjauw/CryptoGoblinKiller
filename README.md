@@ -4,6 +4,9 @@ Inspired by movement shooters such as Titanfall, our team set out to create this
 
 [![Watch the demo](https://img.youtube.com/vi/bBX8gWQfpy4/0.jpg)](https://www.youtube.com/watch?v=bBX8gWQfpy4)
 
+## Playable Demo
+Itch: https://karenalice.itch.io/cruise-fix-hunter
+
 ## Technologies
 - C#
 - Unity
@@ -20,5 +23,4 @@ Inspired by movement shooters such as Titanfall, our team set out to create this
 - Wallrunning
 - Physics-based movement controller
 
-## Playable Demo
-Itch: https://karenalice.itch.io/cruise-fix-hunter
+
