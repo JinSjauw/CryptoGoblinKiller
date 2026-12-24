@@ -1,21 +1,22 @@
 # Cruise Fix Hunter
-Geïnspireerd door movement shooters zoals Titanfall zijn wij als team aan de slag gegaan met dit project!
 
-## Technologieën
+Inspired by movement shooters such as Titanfall, our team set out to create this project!
+
+## Technologies
 - C#
 - Unity
 - Git
 - Blender
 
 ## Features
-- Speelbaar wave defense level
-- Wapenfunctionaliteit; schieten/reloaden/switchen van wapen
-- Een revolver voor precisie en een shotgun voor hogere damage
-- Goblin enemies met hoofd + torso hitdetection
+- Playable wave-defense level
+- Weapon functionality: shooting, reloading, and switching weapons
+- A revolver for precision and a shotgun for higher damage
+- Goblin enemies with head and torso hit detection
 - Grappling hook
-- Procedurele animaties grappling hook, wapen reload & recoil
+- Procedural animations for the grappling hook, weapon reloads, and recoil
 - Wallrunning
-- Physics based movement controller
+- Physics-based movement controller
 
-## Speelbare Demo
+## Playable Demo
 Itch: https://karenalice.itch.io/cruise-fix-hunter
