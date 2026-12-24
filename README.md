@@ -2,6 +2,8 @@
 
 Inspired by movement shooters such as Titanfall, our team set out to create this project!
 
+[![Watch the demo](https://img.youtube.com/vi/bBX8gWQfpy4/0.jpg)](https://www.youtube.com/watch?v=bBX8gWQfpy4)
+
 ## Technologies
 - C#
 - Unity
